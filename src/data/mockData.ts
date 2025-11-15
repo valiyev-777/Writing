@@ -1,0 +1,97 @@
+import type { Essay, Student } from "../types";
+
+export const mockEssays: Essay[] = [
+  {
+    id: "1",
+    studentId: "s1",
+    studentName: "Alice Johnson",
+    title: "Climate Change and Its Impact",
+    content: "Climate change is one of the most pressing issues of our time...",
+    status: "reviewed",
+    submittedAt: "2024-01-15T10:00:00Z",
+    bandScore: 7.5,
+    feedback:
+      "Excellent analysis with strong arguments. Consider adding more specific examples.",
+    reviewedAt: "2024-01-16T14:30:00Z",
+  },
+  {
+    id: "2",
+    studentId: "s1",
+    studentName: "Alice Johnson",
+    title: "The Future of Technology",
+    content: "Technology continues to evolve at an unprecedented rate...",
+    status: "submitted",
+    submittedAt: "2024-01-20T09:15:00Z",
+  },
+  {
+    id: "3",
+    studentId: "s2",
+    studentName: "Bob Smith",
+    title: "Social Media and Society",
+    content: "Social media has transformed how we communicate...",
+    status: "reviewed",
+    submittedAt: "2024-01-18T11:20:00Z",
+    bandScore: 8.0,
+    feedback: "Well-structured essay with good use of evidence.",
+    reviewedAt: "2024-01-19T16:00:00Z",
+  },
+  {
+    id: "4",
+    studentId: "s3",
+    studentName: "Carol Williams",
+    title: "Education in the Digital Age",
+    content: "The digital revolution has changed education forever...",
+    status: "reviewed",
+    submittedAt: "2024-01-17T13:45:00Z",
+    bandScore: 6.5,
+    feedback: "Good ideas but needs more depth in analysis.",
+    reviewedAt: "2024-01-18T10:15:00Z",
+  },
+  {
+    id: "5",
+    studentId: "s2",
+    studentName: "Bob Smith",
+    title: "Urban Planning Challenges",
+    content: "Cities face numerous challenges in the 21st century...",
+    status: "submitted",
+    submittedAt: "2024-01-22T08:30:00Z",
+  },
+];
+
+export const mockStudents: Student[] = [
+  {
+    id: "s1",
+    name: "Alice Johnson",
+    email: "alice@example.com",
+    averageScore: 7.5,
+    totalEssays: 2,
+  },
+  {
+    id: "s2",
+    name: "Bob Smith",
+    email: "bob@example.com",
+    averageScore: 8.0,
+    totalEssays: 2,
+  },
+  {
+    id: "s3",
+    name: "Carol Williams",
+    email: "carol@example.com",
+    averageScore: 6.5,
+    totalEssays: 1,
+  },
+  {
+    id: "s4",
+    name: "David Brown",
+    email: "david@example.com",
+    averageScore: 7.8,
+    totalEssays: 3,
+  },
+  {
+    id: "s5",
+    name: "Emma Davis",
+    email: "emma@example.com",
+    averageScore: 7.2,
+    totalEssays: 2,
+  },
+];
